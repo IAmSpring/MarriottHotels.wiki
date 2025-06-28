@@ -3,16 +3,16 @@
 Welcome to the Marriott Hotels AI Platform documentation! This wiki provides comprehensive information about our next-generation hotel management system that combines cutting-edge AI technology with exceptional hospitality services.
 
 ## 🌟 Quick Links
-- [Technical Documentation](Technical-Documentation)
-- [Development Setup](Development-Setup)
-- [API Reference](API-Reference)
-- [Contributing Guidelines](Contributing)
+- [Technical Documentation](https://github.com/IAmSpring/MarriottHotels/tree/main/docs/architecture)
+- [Development Setup](https://github.com/IAmSpring/MarriottHotels/tree/main/docs/devops)
+- [API Reference](https://github.com/IAmSpring/MarriottHotels/tree/main/docs/backend)
+- [Contributing Guidelines](https://github.com/IAmSpring/MarriottHotels/blob/main/README.md)
 
 ## 📱 Demo Videos
-- [Marriott Hotel Platform Demo](docs/Marriott%20Hotel%20Platform.mov)
-- [Platform Documentation Overview](docs/Marriott%20Hotel%20Documentation.mov)
-- [Admin Dashboard Walkthrough](docs/Marriott%20Hotel%20Admin.mov)
-- [Feature Walkthrough](docs/Marriott%20Hotel%20Walkthrough.mov)
+- [Marriott Hotel Platform Demo](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/Marriott%20Hotel%20Platform.mov)
+- [Platform Documentation Overview](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/Marriott%20Hotel%20Documentation.mov)
+- [Admin Dashboard Walkthrough](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/Marriott%20Hotel%20Admin.mov)
+- [Feature Walkthrough](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/Marriott%20Hotel%20Walkthrough.mov)
 
 ## 🎯 Overview
 
@@ -82,34 +82,34 @@ graph TD
 ## 🚀 Getting Started
 
 To get started with the Marriott Hotels AI Platform, check out:
-1. [Development Setup Guide](Development-Setup)
-2. [Local Environment Configuration](Environment-Configuration)
-3. [Contributing Guidelines](Contributing)
+1. [Development Setup Guide](https://github.com/IAmSpring/MarriottHotels/tree/main/docs/devops/environment-management.md)
+2. [Local Environment Configuration](https://github.com/IAmSpring/MarriottHotels/tree/main/docs/infrastructure/infrastructure-setup.md)
+3. [Contributing Guidelines](https://github.com/IAmSpring/MarriottHotels/blob/main/README.md)
 
 ## 📚 Documentation Structure
 
 Our documentation is organized into the following main sections:
 
-- **[Technical Documentation](Technical-Documentation)**
-  - Architecture Overview
-  - Component Documentation
-  - API Reference
-  - Database Schema
+- **[Technical Documentation](https://github.com/IAmSpring/MarriottHotels/tree/main/docs/architecture)**
+  - [Architecture Overview](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/architecture/system-overview.md)
+  - [Component Documentation](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/architecture/component-structure.md)
+  - [API Reference](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/backend/api-design.md)
+  - [Database Schema](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/backend/database-schema.md)
 
-- **[User Guides](User-Guides)**
-  - Admin Dashboard Guide
-  - Booking Management
-  - AI Assistant Usage
-  - Voice Command Reference
+- **[User Guides](https://github.com/IAmSpring/MarriottHotels/tree/main/docs/features)**
+  - [Admin Dashboard Guide](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/features/chatbot-implementation.md)
+  - [Booking Management](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/backend/server-architecture.md)
+  - [AI Assistant Usage](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/ai/assistant-architecture.md)
+  - [Voice Command Reference](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/ai/voice-processing.md)
 
-- **[Development](Development)**
-  - Setup Guide
-  - Best Practices
-  - Testing Guidelines
-  - Deployment Procedures
+- **[Development](https://github.com/IAmSpring/MarriottHotels/tree/main/docs/devops)**
+  - [Setup Guide](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/devops/environment-management.md)
+  - [Best Practices](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/devops/ci-cd-pipeline.md)
+  - [Testing Guidelines](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/testing/testing-strategy.md)
+  - [Deployment Procedures](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/deployment/production-pipeline.md)
 
-- **[API Reference](API-Reference)**
-  - GraphQL Schema
-  - REST Endpoints
-  - Authentication
-  - Rate Limiting
+- **[API Reference](https://github.com/IAmSpring/MarriottHotels/tree/main/docs/backend)**
+  - [GraphQL Schema](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/backend/api-design.md)
+  - [REST Endpoints](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/backend/server-architecture.md)
+  - [Authentication](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/backend/authentication.md)
+  - [Rate Limiting](https://github.com/IAmSpring/MarriottHotels/blob/main/docs/backend/server-architecture.md)
