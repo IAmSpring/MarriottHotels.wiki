@@ -2,8 +2,6 @@
 
 Welcome to the Marriott Hotels AI Platform documentation! This wiki provides comprehensive information about our next-generation hotel management system that combines cutting-edge AI technology with exceptional hospitality services.
 
-![AI Concierge Assistant](AI%20Concierge%20Assistant.png)
-
 ## 🌟 Quick Links
 - [Technical Documentation](Technical-Documentation)
 - [Development Setup](Development-Setup)
@@ -115,22 +113,3 @@ Our documentation is organized into the following main sections:
   - REST Endpoints
   - Authentication
   - Rate Limiting
-
-## 🤝 Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](Contributing) for details on:
-- Code of Conduct
-- Development Process
-- Pull Request Guidelines
-- Testing Requirements
-
-## 📞 Support
-
-For support and questions:
-- Create an issue in the repository
-- Contact the development team
-- Check the [FAQ](FAQ) section
-
----
-
-*Last updated: [Current Date]* 
